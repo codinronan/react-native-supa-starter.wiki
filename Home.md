@@ -1,0 +1,1 @@
+From https://www.reddit.com/r/Supabase/comments/1hfi1bd/your_all_in_one_react_native_and_supabase_starter/
